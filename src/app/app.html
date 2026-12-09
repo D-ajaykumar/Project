@@ -1,1 +1,25 @@
-<app-user/>
+<!-- <app-user/> -->
+<div>
+<nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <!-- <a class="navbar-brand" routerLink="/home">Navbar</a> -->
+    <!-- <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavAltMarkup" aria-controls="navbarNavAltMarkup" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button> -->
+    <div class="collapse navbar-collapse" id="navbarNavAltMarkup">
+      <div class="navbar-nav">
+        <a class="nav-link active" aria-current="page" routerLink="pages/home" routerLinkActive="active-route" [routerLinkActiveOptions]="{exact: true}"><i class="bi bi-house"></i>Home</a>
+        <a class="nav-link" routerLink="pages/about" routerLinkActive="active-route"><i class="bi bi-info-circle"></i>About</a>
+        <a class="nav-link" routerLink="pages/contact" routerLinkActive="active-route"><i class="bi bi-telephone"></i>Contact</a>
+        <a class="nav-link" routerLink="pages/product" routerLinkActive="active-route"><i class="bi bi-book"></i>Product</a>
+        <a class="nav-link" routerLink="pages/dashboard" routerLinkActive="active-route">Dashboard</a>
+        <a class="nav-link" routerLink="pages/login" routerLinkActive="active-route">Login</a>
+      </div>
+    </div>
+  </div>
+</nav>
+<!-- Rouer Outlet -->
+ <div class="mx-3">
+<router-outlet></router-outlet>
+</div>
+</div>
